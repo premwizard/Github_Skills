@@ -17,6 +17,7 @@ Instead of scattering completed learning exercises across separate small reposit
   - [Scale Institutional Knowledge using Copilot Spaces](#scale-institutional-knowledge-using-copilot-spaces)
   - [Integrate MCP with Copilot](#integrate-mcp-with-copilot)
 - [Git History Preservation](#git-history-preservation)
+- [Archived Issues & Pull Requests](#archived-issues--pull-requests)
 - [License](#license)
 
 ## Included Skills
@@ -92,6 +93,19 @@ Because `--squash` was **not** used:
   > **Note:** With `git subtree add`, original commits keep their exact original SHAs and paths, so `git log -- <folder>` and folder-level views show the import merge commit date, while `git log`, `git log --graph`, and `git log <subtree-split-commit>` show every original commit with its exact original date.
 - Each import also added a subtree merge commit pointing to the original repository's `main` commit as its second parent (`git log --merges --grep="git-subtree-dir:"`).
 - All original repositories remain untouched on GitHub.
+
+## Archived Issues & Pull Requests
+
+All **20 issues** (open and closed, with **92 comments**) and **7 pull requests** (open, closed, and merged, with changed files, reviews, and metadata) from the original repositories are archived in Markdown and raw JSON inside each skill folder, preserving exact original `#numbers`, authors, and timestamps:
+
+| Skill Folder | Archive Index | Issues | PRs |
+| --- | --- | ---: | ---: |
+| [`introduction-to-github/`](./introduction-to-github) | [github-archive/](./introduction-to-github/github-archive/README.md) | 1 | 3 |
+| [`communicate-using-markdown/`](./communicate-using-markdown) | [github-archive/](./communicate-using-markdown/github-archive/README.md) | 1 | 1 |
+| [`github-pages/`](./github-pages) | [github-archive/](./github-pages/github-archive/README.md) | 1 | 0 |
+| [`code-with-codespaces/`](./code-with-codespaces) | [github-archive/](./code-with-codespaces/github-archive/README.md) | 1 | 0 |
+| [`scale-institutional-knowledge-using-copilot-spaces/`](./scale-institutional-knowledge-using-copilot-spaces) | [github-archive/](./scale-institutional-knowledge-using-copilot-spaces/github-archive/README.md) | 3 | 2 |
+| [`integrate-mcp-with-copilot/`](./integrate-mcp-with-copilot) | [github-archive/](./integrate-mcp-with-copilot/github-archive/README.md) | 13 | 1 |
 
 ## License
 
